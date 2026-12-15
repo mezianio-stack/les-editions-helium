@@ -69,7 +69,7 @@ a:hover { color: var(--orange); }
 }
 
 .brand { display: flex; align-items: center; gap: 0.7rem; }
-.brand img { height: 46px; width: auto; }
+.brand img { height: 36px; width: auto; }
 .brand-text { line-height: 1.1; }
 .brand-text strong {
   font-family: var(--font-head);
