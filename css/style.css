@@ -64,7 +64,7 @@ a:hover { color: var(--orange); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 2rem;
   padding-block: 0.55rem;
 }
 
@@ -83,8 +83,8 @@ a:hover { color: var(--orange); }
 
 .main-nav ul { list-style: none; display: flex; align-items: center; gap: 0.85rem; }
 .main-nav a {
-  font-size: 0.8rem;
-  letter-spacing: 0.06em;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
   color: var(--ink);
   padding: 0.3rem 0;
   border-bottom: 2px solid transparent;
@@ -713,6 +713,7 @@ html[dir="rtl"] .quote { border-inline-start: none; border-inline-end: 3px solid
 }
 
 @media (max-width: 820px) {
+  .header-inner { gap: 1rem; }
   .nav-toggle { display: block; }
 
   .main-nav {
