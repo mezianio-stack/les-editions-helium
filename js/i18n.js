@@ -550,6 +550,7 @@ window.I18N = {
   },
   "renc.sari.title": { fr: "Présentation de l'œuvre du Dr Sari-Ali Hikmet", ar: "تقديم أعمال الد. ساري علي حكمت" },
   "renc.sari.date": { fr: "Communication — dédicace", ar: "محاضرة — توقيع" },
+  "renc.sari.affiche": { fr: "Affiche — 9ᵉ centenaire de la naissance de Sidi Boumediene, Instituto Cervantes d’Oran", ar: "ملصق — الذكرى المئوية التاسعة لميلاد سيدي بومدين، معهد سرفانتس بالجزائر العاصمة" },
   "renc.sari.desc": {
     fr: "Présentation des traductions des grands poètes soufis et du livre audio bilingue en coédition KINMEDIAS.",
     ar: "تقديم ترجمات كبار الشعراء الصوفيّة والكتاب الصوتيّ ثنائيّ اللغة بالتعاون مع كين ميديا."

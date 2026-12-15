@@ -464,6 +464,13 @@ html[dir="rtl"] .main-nav .sub-menu { left: auto; right: 50%; transform: transla
 .event-card .photos.multi .photo.video-full { grid-column: 1 / -1; max-height: none; }
 .event-card .photos.multi .photo.video-full video { width: 100%; aspect-ratio: 16 / 9; max-height: 24rem; background: #000; }
 .event-card .photos .photo { min-height: 100%; }
+.event-card .photo-caption {
+  margin: 0.35rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  font-style: italic;
+  color: var(--ink-soft);
+}
 .event-card.no-photo { grid-template-columns: 1fr; }
 .event-card .info { padding: 1.7rem 1.9rem; }
 .event-card .date {
