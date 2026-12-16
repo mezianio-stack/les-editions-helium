@@ -572,7 +572,7 @@ window.I18N = {
   },
   "renc.habille.title": { fr: "L'habillement masculin en Algérie — communication & dédicace", ar: "اللباس الرجالي في الجزائر — محاضرة وتوقيع" },
   "renc.habille.date": { fr: "Communication — dédicace", ar: "محاضرة — توقيع" },
-  "renc.habille.lieu": { fr: "Lieu : ESBA, Alger — Centre d'interprétation du costume algérien traditionnel, Tlemcen", ar: "المكان: المدرسة العليا للفنون الجميلة، الجزائر — مركز تفسير اللباس الجزائري التقليدي، تلمسان" },
+  "renc.habille.lieu": { fr: "Lieux : ESBA, Alger — Centre d'interprétation du costume algérien traditionnel, Tlemcen", ar: "الأماكن: المدرسة العليا للفنون الجميلة، الجزائر — مركز تفسير اللباس الجزائري التقليدي، تلمسان" },
   "renc.habille.desc": {
     fr: "Communication et dédicace du nouvel ouvrage de Mohamed Labidi, premier titre de la collection « Devoir de mémoire ». Séance de signature en présence de l'auteur.",
     ar: "محاضرة وتوقيع للكتاب الجديد لمحمد العبيدي، أوّل عنوان في سلسلة «واجب الذاكرة». جلسة توقيع بحضور المؤلّف."
