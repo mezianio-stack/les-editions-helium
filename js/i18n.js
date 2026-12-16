@@ -601,7 +601,7 @@ window.I18N = {
   },
   "renc.atelier.lieu": { fr: "Lieu : Alger", ar: "المكان: الجزائر" },
   "renc.moma.lieu": { fr: "Lieu : MAMO — Musée d'art moderne d'Oran", ar: "المكان: متحف الفنّ الحديث بوهران" },
-  "renc.badaoui.lieu": { fr: "Lieu : Parc de la Liberté - Alger", ar: "المكان: حديقة الحرية - الجزائر" },
+  "renc.badaoui.lieu": { fr: "Lieu : Palais de la Culture - Alger", ar: "المكان: قصر الثقافة - الجزائر" },
   "renc.sari.lieu": { fr: "Lieu : MAMA — Musée d'art moderne d'Alger", ar: "المكان: متحف الفنّ الحديث بالجزائر العاصمة" },
   "renc.expressions.lieu": { fr: "Lieu : Palais des Raïs — Bastion 23, Alger", ar: "المكان: قصر الرياس — الباستيون 23، الجزائر العاصمة" },
   "ev.sila.lieu": { fr: "Lieu : Palais des Expositions, Alger", ar: "المكان: قصر المعارض، الجزائر" },
