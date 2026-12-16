@@ -579,7 +579,7 @@ window.I18N = {
   },
   "renc.arts.date": { fr: "Communication — dédicace", ar: "محاضرة — توقيع" },
   "renc.arts.title": { fr: "Les Arts Contemporains Algériens — une réalité, ou un simple exercice de style !? 1989-1999", ar: "الفنون المعاصرة الجزائرية — واقعٌ أم مجرّد تمرينٍ أسلوبي؟! 1999-1989" },
-  "renc.arts.lieu": { fr: "Lieu : Dar Abdeltif — librairie l'Arbre à dires, Alger", ar: "المكان: دار عبد الطيف — مكتبة «شجرة الحكايات»، الجزائر" },
+  "renc.arts.lieu": { fr: "Lieux : Dar Abdeltif — librairie l'Arbre à dires, Alger", ar: "الأماكن: دار عبد الطيف — مكتبة «شجرة الحكايات»، الجزائر" },
   "renc.arts.desc": {
     fr: "Communication et dédicace de l'essai « Les Arts Contemporains Algériens » de Jaoudet Gassouma, adapté de sa thèse de magister.",
     ar: "محاضرة وتوقيع لكتاب «الفنون المعاصرة الجزائرية» لجودت قسّومة، وهو مقتبسٌ من أطروحته."
