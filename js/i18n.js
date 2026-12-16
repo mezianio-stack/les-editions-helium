@@ -49,6 +49,13 @@ window.I18N = {
   "ev.fibda.title": { fr: "FIBDA 2025 — Festival international de la BD d’Alger", ar: "فيبدا 2025 — المهرجان الدولي للقصص المصوّرة بالجزائر العاصمة" },
   "ev.fibda.lieu": { fr: "Alger — 1er au 5 octobre 2025", ar: "الجزائر العاصمة — من 1 إلى 5 أكتوبر 2025" },
   "ev.fibda.desc": { fr: "Présence des Éditions Hélium du 1er au 5 octobre au FIBDA 2025.", ar: "حضور منشورات هيليوم من 1 إلى 5 أكتوبر في فيبدا 2025." },
+  "ev.badaoui.date": { fr: "Dédicace", ar: "توقيع" },
+  "ev.badaoui.title": { fr: "Rencontre avec Badawi Mohamed", ar: "لقاء مع بداوي محمد" },
+  "ev.badaoui.lieu": { fr: "Lieu : Parc de la Liberté, Palais de la Culture - Alger", ar: "المكان: حديقة الحرية، قصر الثقافة - الجزائر" },
+  "ev.badaoui.desc": {
+    fr: "Conférence sur le thème « Pourquoi écrire et pour qui écrire ? » et dédicace du recueil « Schistes et Mica ».",
+    ar: "محاضرة حول موضوع «لماذا نكتب ولِمَن نكتب؟» وتوقيع ديوان «الشّيست والميكا»."
+  },
   "ev.workshop.date": { fr: "Workshops", ar: "ورشات" },
   "ev.workshop.title": { fr: "Workshops « vidéo art » — École supérieure des beaux-arts d’Alger", ar: "ورشات « فنّ الفيديو » — المدرسة العليا للفنون الجميلة بالجزائر" },
   "ev.workshop.session": { fr: "Février 2024", ar: "فيفري 2024" },
@@ -594,7 +601,7 @@ window.I18N = {
   },
   "renc.atelier.lieu": { fr: "Lieu : Alger", ar: "المكان: الجزائر" },
   "renc.moma.lieu": { fr: "Lieu : MAMO — Musée d'art moderne d'Oran", ar: "المكان: متحف الفنّ الحديث بوهران" },
-  "renc.badaoui.lieu": { fr: "Lieu : Palais de la culture, Alger", ar: "المكان: قصر الثقافة، الجزائر" },
+  "renc.badaoui.lieu": { fr: "Lieu : Parc de la Liberté, Palais de la Culture - Alger", ar: "المكان: حديقة الحرية، قصر الثقافة - الجزائر" },
   "renc.sari.lieu": { fr: "Lieu : MAMA — Musée d'art moderne d'Alger", ar: "المكان: متحف الفنّ الحديث بالجزائر العاصمة" },
   "renc.expressions.lieu": { fr: "Lieu : Palais des Raïs — Bastion 23, Alger", ar: "المكان: قصر الرياس — الباستيون 23، الجزائر العاصمة" },
   "ev.sila.lieu": { fr: "Lieu : Palais des Expositions, Alger", ar: "المكان: قصر المعارض، الجزائر" },
