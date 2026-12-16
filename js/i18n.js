@@ -18,7 +18,6 @@ window.I18N = {
 
   /* ---------- Navigation ---------- */
   "nav.accueil": { fr: "Accueil", ar: "الرئيسية" },
-  "nav.maison": { fr: "La maison", ar: "دار النشر" },
   "nav.ouvrages": { fr: "Ouvrages édités", ar: "إصداراتنا" },
   "nav.paraitre": { fr: "À paraître", ar: "قريباً" },
   "nav.auteurs": { fr: "Auteurs", ar: "الكتّاب" },
@@ -674,33 +673,6 @@ window.I18N = {
   "contact.msg": { fr: "Votre message", ar: "رسالتكم" },
   "contact.send": { fr: "Envoyer le message", ar: "إرسال الرسالة" },
   "contact.success": { fr: "Merci ! Votre message a bien été envoyé.", ar: "شكراً! تمّ إرسال رسالتكم بنجاح." },
-
-  /* ---------- La maison ---------- */
-  "maison.title": { fr: "La maison", ar: "دار النشر" },
-  "maison.sub": { fr: "Deux pôles : le sacré et le profane.", ar: "قطبان: المقدّس والمدنّس." },
-  "maison.projet": { fr: "Le projet éditorial", ar: "المشروع التحريري" },
-  "maison.p1": {
-    fr: "Notre maison d'édition est née de la volonté d'apporter des solutions différentes à votre projet d'édition. Toute récente, elle est constituée d'une équipe de passionnés et de professionnels aguerris.",
-    ar: "وُلدت دارنا من رغبةٍ في تقديم حلولٍ مختلفة لمشروعك في النشر. دارٌ حديثة النشأة، تتكوّن من فريقٍ من المتحمّسين والمهنيّين ذوي الخبرة."
-  },
-  "maison.p2": {
-    fr: "Notre souhait est d'établir des liens personnels avec les auteurs et de leur offrir un véritable travail éditorial. Il ne s'agit pas d'imprimer le texte tel quel, sans qu'il soit travaillé, préparé, corrigé, mis en pages. Toutes ces étapes s'effectuent toujours en étroite collaboration avec l'auteur.",
-    ar: "نرغب في إقامة علاقات شخصيّة مع الكُتّاب وتقديم عملٍ تحريريّ حقيقيّ. لا نطبع النصّ كما هو دون أن يُعمل عليه ويُهيّأ ويُصحَّح ويُنسَّق. وكلّ هذه المراحل تتمّ دائماً بتعاون وثيق مع الكاتب."
-  },
-  "maison.p3": {
-    fr: "Nous éditons les ouvrages qui nous semblent mériter de rencontrer leur lectorat et que nous pensons pouvoir travailler et promouvoir. Notre souci n'est pas de publier coûte que coûte, mais de le faire bien.",
-    ar: "ننشر الكتب التي نرى أنّها تستحقّ أن تلقى قرّاءها ويمكننا أن نُعمل عليها ونروّجها. همّنا ليس النشر بأيّة تكلفة، بل النشر الحسن."
-  },
-  "maison.poleTitle": { fr: "Le sacré et le profane", ar: "المقدّس والمدنّس" },
-  "maison.poleP": {
-    fr: "Le concept proposé par nos éditions est que chaque ouvrage édité est une aventure humaine et culturelle, mettant en rapport des artistes peintres avec des auteurs. Les ouvrages évoluent selon un schéma scénographique dont le cheminement de la rythmique sonore, poétique et métaphysique des mots se déploie sur un récit graphique abstrait, narratif ou philosophique.",
-    ar: "مفهوم دارنا أنّ كلّ كتابٍ هو مغامرة إنسانيّة وثقافيّة تربط فنّانين بكتّاب. الكتب تتقدّم وفق مخطّط سينوغرافيّ يتكشّف فيه إيقاع الكلمات على سردٍ بصريّ تجريديّ أو سرديّ أو فلسفيّ."
-  },
-  "maison.equipe": { fr: "L'équipe", ar: "الفريق" },
-  "maison.equipeP": {
-    fr: "Une équipe de professionnels : l'éditeur, chef d'orchestre qui fait le lien entre l'auteur et l'équipe ; le comité de lecture, réuni chaque semaine et animé par le responsable éditorial ; la responsable de la fabrication, lien entre la création et l'imprimeur ; les graphistes et les illustrateurs qui donnent à chaque livre son identité.",
-    ar: "فريقٌ من المهنيّين: الناشر قائد الأوركسترا الذي يربط بين الكاتب والفريق؛ لجنة القراءة التي تجتمع كلّ أسبوع ويديرها المسؤول التحريريّ؛ المسؤولة عن التصنيع، حلقة الوصل بين الإبداع والمطبعة؛ الرسّامون ومصمّمو الغرافيك الذين يمنحون كلّ كتابٍ هويّته."
-  },
 
   /* ---------- Pied de page ---------- */
   "footer.about": {

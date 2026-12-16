@@ -19,7 +19,6 @@ Puis ouvrir dans le navigateur : http://localhost:8000
 
     site-helium/
     ├── index.html              → Accueil
-    ├── maison.html             → La maison (projet éditorial, équipe)
     ├── ouvrages.html           → Les 21 livres édités
     ├── a-paraitre.html         → Prochains titres
     ├── auteurs.html            → Auteurs + artistes plasticiens (avec portraits)
@@ -202,7 +201,7 @@ Ces coordonnées sont répétées dans le pied de page de **chaque** page et sur
   le slogan « le sacré et le profane » restent présents dans le contenu
   (accueil, pieds de page).
 - **Menu (06/09/2026)** : ordre et libellés redéfinis — Accueil (retiré, le
-  logo ramène à l'accueil), La maison, Ouvrages édités, À paraître, Auteurs,
+  logo ramène à l'accueil), Ouvrages édités, À paraître, Auteurs,
   Galerie, Rencontres, signatures, Évènements ▾ (sous-menu **Workshops** →
   nouvelle page `workshops`), Hommage, Arts vidéo, Publier, Librairies
   (ex-Points de vente), Contact. Le sous-menu « Évènements ▾ Workshops » est
