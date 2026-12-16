@@ -56,6 +56,9 @@ window.I18N = {
     fr: "Conférence sur le thème « Pourquoi écrire et pour qui écrire ? » et dédicace du recueil « Schistes et Mica ».",
     ar: "محاضرة حول موضوع «لماذا نكتب ولِمَن نكتب؟» وتوقيع ديوان «الشّيست والميكا»."
   },
+  "ev.bedjaoui.date": { fr: "Dédicace", ar: "توقيع" },
+  "ev.bedjaoui.title": { fr: "Rencontre avec Ahmed Bedjaoui", ar: "لقاء مع أحمد بجاوي" },
+  "ev.bedjaoui.lieu": { fr: "Lieu : Théâtre Régional de Mostaganem", ar: "المكان: المسرح الجهوي لمستغانم" },
   "ev.workshop.date": { fr: "Workshops", ar: "ورشات" },
   "ev.workshop.title": { fr: "Workshops « vidéo art » — École supérieure des beaux-arts d’Alger", ar: "ورشات « فنّ الفيديو » — المدرسة العليا للفنون الجميلة بالجزائر" },
   "ev.workshop.session": { fr: "Février 2024", ar: "فيفري 2024" },
